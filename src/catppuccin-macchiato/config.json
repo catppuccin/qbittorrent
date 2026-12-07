@@ -2,30 +2,39 @@
   "colors": {
       "Palette.Window": "#24273a",
       "Palette.WindowText": "#cad3f5",
+      "Palette.WindowTextDisabled": "#8087a2",
+
       "Palette.Base": "#181926",
       "Palette.AlternateBase": "#1e2030",
+
       "Palette.Text": "#cad3f5",
+      "Palette.TextDisabled": "#8087a2",
+
+      "Palette.PlaceholderText": "#939ab7",
+
+      "Palette.BrightText": "#c6a0f6",
+      "Palette.BrightTextDisabled": "#8087a2",
+
       "Palette.ToolTipBase": "#363a4f",
       "Palette.ToolTipText": "#cad3f5",
-      "Palette.BrightText": "#c6a0f6",
+      "Palette.ToolTipTextDisabled": "#8087a2",
+
       "Palette.Highlight": "#8aadf4",
       "Palette.HighlightedText": "#181926",
+      "Palette.HighlightedTextDisabled": "#8087a2",
+
       "Palette.Button": "#363a4f",
       "Palette.ButtonText": "#cad3f5",
+      "Palette.ButtonTextDisabled": "#8087a2",
+
       "Palette.Link": "#8aadf4",
       "Palette.LinkVisited": "#b7bdf8",
+
       "Palette.Light": "#5b6078",
       "Palette.Midlight": "#494d64",
       "Palette.Mid": "#24273a",
       "Palette.Dark": "#1e2030",
       "Palette.Shadow": "#181926",
-      "Palette.PlaceholderText": "#939ab7",
-      "Palette.WindowTextDisabled": "#8087a2",
-      "Palette.TextDisabled": "#8087a2",
-      "Palette.ToolTipTextDisabled": "#8087a2",
-      "Palette.BrightTextDisabled": "#8087a2",
-      "Palette.HighlightedTextDisabled": "#8087a2",
-      "Palette.ButtonTextDisabled": "#8087a2",
 
       "RSS.ReadArticle": "#939ab7",
       "RSS.UnreadArticle": "#8aadf4",
@@ -38,21 +47,28 @@
       "Log.BannedPeer": "#ed8796",
 
       "TransferList.Downloading": "#a6da95",
-      "TransferList.StalledDownloading": "#8087a2",
       "TransferList.DownloadingMetadata": "#a6da95",
-      "TransferList.ForcedDownloadingMetadata": "#91d7e3",
-      "TransferList.ForcedDownloading": "#a6da95",
       "TransferList.Uploading": "#8aadf4",
-      "TransferList.StalledUploading": "#8aadf4",
-      "TransferList.ForcedUploading": "#8aadf4",
+
+      "TransferList.ForcedDownloading": "#f5a97f",
+      "TransferList.ForcedDownloadingMetadata": "#f5a97f",
+      "TransferList.ForcedUploading": "#91d7e3",
+
       "TransferList.QueuedDownloading": "#8bd5ca",
       "TransferList.QueuedUploading": "#8bd5ca",
+
       "TransferList.CheckingDownloading": "#8bd5ca",
-      "TransferList.CheckingUploading": "#8bd5ca",
       "TransferList.CheckingResumeData": "#8bd5ca",
-      "TransferList.PausedDownloading": "#f5a97f",
-      "TransferList.PausedUploading": "#f5a97f",
+      "TransferList.CheckingUploading": "#8bd5ca",
+
+      "TransferList.StalledDownloading": "#8087a2",
+      "TransferList.StalledUploading": "#8aadf4",
+
+      "TransferList.StoppedDownloading": "#939ab7",
+      "TransferList.StoppedUploading": "#c6a0f6",
+
       "TransferList.Moving": "#8bd5ca",
+
       "TransferList.MissingFiles": "#ed8796",
       "TransferList.Error": "#ed8796"
   }
